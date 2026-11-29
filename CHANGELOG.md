@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.9 — stable / 正式版
+
+- **Removed the CVC / Cross-Version Compatibility dependency.** The mod now requires **BaseLib only**; 1.2.8 and earlier still expected CVC.
+- Rewrote the Steam Workshop description with a dedicated **card-pool exclusion** section: how to exclude/restore from the card library, the settings search, preset bans, the red “Excluded” badge, and the exact scope (rewards / shops / random generation, not existing decks, not hard-coded grants, multiplayer needs matching lists).
+- No card-behaviour changes: the DLL/PCK are identical to 1.2.8; this release is the BaseLib-only manifest + documentation update.
+
 ## 1.2.8 — stable / 正式版
 
 - Fixed **Ki Verse** (`v0.113.1`) upgrade: upgrading now correctly gives **2 stacks** instead of 1. The manual version was not marked as custom, so the generic upgrade patch skipped `UpgradeValueBy(1)`.
