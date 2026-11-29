@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.10 — stable / 正式版
+
+- Fixed **Borrowed Time** (`v0.99.1`): the old implementation read `DynamicVars.Doom`, which no longer exists on the 0.114 card model, threw `InvalidCastException`, and never applied Doom. The card now applies the fixed 0.99 value of **3 Doom**.
+- Made the Doom application bounded (2-second guard) and non-blocking, with explicit start/applied/timeout/energy log lines; the play pipeline always finishes and the card leaves the play area.
+- Scoped the remaining legacy `IsVersion` checks to the card being previewed/played, so previewing another version no longer inherits the globally selected version.
+- Added `tools/check_patches.py` to catch Task-prefix patches that skip without assigning `__result`, and card patches that still use a global version check.
+
 ## 1.2.9 — stable / 正式版
 
 - **Removed the CVC / Cross-Version Compatibility dependency.** The mod now requires **BaseLib only**; 1.2.8 and earlier still expected CVC.
