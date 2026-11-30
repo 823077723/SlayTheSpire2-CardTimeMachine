@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.14 — stable / 正式版
+
+- **双重射击（Twin Shot）补 v0.113.1 旧版**：改名前的「快速射击」形态，1 费、Uncommon、3 点伤害 3 次，升级 3×4；`OnPlay` 与当前完全同构，只覆盖数值、稀有度与升级（命中 +1）。
+- **Cinder 0.99**：改为逐行复刻旧实现，从抽牌堆顶消耗 1 张；`CardCmd.Exhaust` 失败时直接移入消耗堆并记日志；移除 0.103.3 重复版本项。
+- 被遗忘的仪式 v0.111.1、墨影小刀 v0.111.1、迷雾/跟踪/同步/幻景/叽诗句旧版补全；14 语言描述同步。
+- 版本 1.2.14；DLL/PCK 与 1.2.13 相同，仅补数据/描述。
+
+## 1.2.13 — stable / 正式版
+
+- **Cinder**：0.99 版本改为直接执行原实现（抽牌堆顶消耗 1 张），不再用超时跳过；异常时兜底移入消耗堆并记录日志。
+- 移除 `cinder v0.103.3`（与当前 0.114 逻辑相同）。
+
 ## 1.2.10 — stable / 正式版
 
 - Fixed **Borrowed Time** (`v0.99.1`): the old implementation read `DynamicVars.Doom`, which no longer exists on the 0.114 card model, threw `InvalidCastException`, and never applied Doom. The card now applies the fixed 0.99 value of **3 Doom**.

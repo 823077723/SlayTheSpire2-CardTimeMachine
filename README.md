@@ -6,7 +6,7 @@
 
 **把被削的卡，切回你喜欢的那个版本。**
 
-[![Release](https://img.shields.io/badge/release-1.2.10-2ea44f)](../../releases)
+[![Release](https://img.shields.io/badge/release-1.2.14-2ea44f)](../../releases)
 [![Requires](https://img.shields.io/badge/requires-BaseLib-8957e5)](#安装)
 [![Game](https://img.shields.io/badge/Slay%20the%20Spire%202-v0.114.0%20public--beta-1f6feb)](https://store.steampowered.com/app/2868840/)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey)](#授权--license)
@@ -33,8 +33,8 @@
 
 ### 当前版本
 
-- **稳定版 `v1.2.10`**：默认推荐，包含 8 版本逐卡回退、卡池排除、预设排除表、违逆/摧残等 13 张卡旧版升级数值修复，以及迷雾/跟踪/同步/幻景/叽诗句旧版本补全。**1.2.9 起只依赖 BaseLib，不再需要 CVC。** 1.2.10 修复「预借时间」v0.99.1 不施加灾厄、卡牌粘在屏幕上的问题。下载 [`CardTimeMachine-1.2.10.zip`](CardTimeMachine-1.2.10.zip)，对应的 Release 是 [`v1.2.10`](../../releases/tag/v1.2.10)。
-- **旧稳定版 `v1.0.6` / `v1.2.8` / `v1.2.9`**：保留归档；新安装请直接用 1.2.10。
+- **稳定版 `v1.2.14`**：默认推荐，包含 8 版本逐卡回退、卡池排除、预设排除表、违逆/摧残等 13 张卡旧版升级数值修复，以及迷雾/跟踪/同步/幻景/叽诗句旧版本补全。**1.2.9 起只依赖 BaseLib，不再需要 CVC。** 1.2.14 修复「预借时间」v0.99.1 不施加灾厄、卡牌粘在屏幕上的问题；Cinder 0.99 改为逐行复刻原实现；并为双重射击补上 v0.113.1「快速射击」旧版（1 费 Uncommon、3×3，升级 3×4）。下载 [`CardTimeMachine-1.2.14.zip`](CardTimeMachine-1.2.14.zip)，对应的 Release 是 [`v1.2.14`](../../releases/tag/v1.2.14)。
+- **旧稳定版 `v1.0.6` / `v1.2.8` / `v1.2.9` / `v1.2.10` / `v1.2.13`**：保留归档；新安装请直接用 1.2.14。
 
 两个包二选一安装，不要同时放进 `mods`。只需要 **BaseLib**；1.2.9 已移除 CVC 依赖。
 
@@ -87,7 +87,7 @@ B 站： [卡牌时光机 · B 站演示](https://www.bilibili.com/video/BV1zA1x
 ### 安装
 
 1. 在 Steam 创意工坊订阅 **BaseLib**（物品 ID `3737335127`）。
-2. 下载 [`CardTimeMachine-1.2.10.zip`](CardTimeMachine-1.2.10.zip)。
+2. 下载 [`CardTimeMachine-1.2.14.zip`](CardTimeMachine-1.2.14.zip)。
 3. 解压后把整个 `CardTimeMachine` 文件夹放进游戏的 `mods` 目录：
 
    ```text
@@ -99,7 +99,7 @@ B 站： [卡牌时光机 · B 站演示](https://www.bilibili.com/video/BV1zA1x
 
 4. 启动游戏。进入 **卡牌百科**，点开一张有旧版本的卡即可预览；设置页会出现「卡牌时光机」的配置入口。
 
-> 旧稳定版 [`CardTimeMachine-1.0.6.zip`](CardTimeMachine-1.0.6.zip) 仍保留在仓库里，但它没有卡池排除，也没有 1.2.x 的升级数值修复；新安装请直接用 1.2.10。
+> 旧稳定版 [`CardTimeMachine-1.0.6.zip`](CardTimeMachine-1.0.6.zip) 仍保留在仓库里，但它没有卡池排除，也没有 1.2.x 的升级数值修复；新安装请直接用 1.2.14。
 
 ### 使用
 
@@ -130,7 +130,7 @@ B 站： [卡牌时光机 · B 站演示](https://www.bilibili.com/video/BV1zA1x
 
 - 只比较**卡牌数据 + 行为**：费用、类型、稀有度、目标、伤害/格挡/抽牌等变量、关键词、升级效果、`OnPlay` 命令序列。
 - 数据和行为都相同的版本会折叠，只显示最新一个正式版；所以不是每张卡都有 8 个选项。
-- 被官方删除的卡（例如 `RapidShot`）不会复活；只处理当前版本仍存在的卡。
+- 被官方删除的卡不会作为独立卡复活；如果它被改名/替代（例如 `RapidShot` → 双重射击），会把旧形态挂到继任卡的旧版本里。
 - 预览时只改显示，不写配置；点「应用」才会写入。
 
 ### 常见问题
@@ -206,8 +206,8 @@ Bilibili: [Card Time Machine · demo](https://www.bilibili.com/video/BV1zA1xzKEX
 
 ### Current release
 
-- **Stable `v1.2.10`** — the default recommendation: eight-version card rollback, card-pool exclusion, preset bans, old-upgrade-value fixes for Defy, Debilitate and 11 other cards, plus the old-version coverage for Haze, Tracking, Synchronize, Eidolon and Ki Verse. **As of 1.2.9 only BaseLib is required; CVC is no longer needed.** 1.2.10 fixes Borrowed Time `v0.99.1` failing to apply Doom and leaving the card stuck on screen. Download [`CardTimeMachine-1.2.10.zip`](CardTimeMachine-1.2.10.zip); the matching release is [`v1.2.10`](../../releases/tag/v1.2.10).
-- **Archived `v1.0.6` / `v1.2.8` / `v1.2.9`** — kept for reference; new installs should use 1.2.10.
+- **Stable `v1.2.14`** — the default recommendation: eight-version card rollback, card-pool exclusion, preset bans, old-upgrade-value fixes for Defy, Debilitate and 11 other cards, plus the old-version coverage for Haze, Tracking, Synchronize, Eidolon and Ki Verse. **As of 1.2.9 only BaseLib is required; CVC is no longer needed.** 1.2.14 fixes Borrowed Time `v0.99.1` failing to apply Doom and leaving the card stuck on screen, restores Cinder's 0.99 exhaust-from-draw-pile behaviour, and adds the `v0.113.1` RapidShot form as an old version of Twin Shot (1 cost, Uncommon, 3×3, upgrade 3×4). Download [`CardTimeMachine-1.2.14.zip`](CardTimeMachine-1.2.14.zip); the matching release is [`v1.2.14`](../../releases/tag/v1.2.14).
+- **Archived `v1.0.6` / `v1.2.8` / `v1.2.9` / `v1.2.10` / `v1.2.13`** — kept for reference; new installs should use 1.2.14.
 
 Install one package or the other, not both. Only **BaseLib** is required; 1.2.9 removed the CVC dependency.
 
@@ -234,7 +234,7 @@ Starting with 1.2.9, every card's library detail view has **Exclude this card / 
 ### Install
 
 1. Subscribe to **BaseLib** (`3737335127`) on the Steam Workshop.
-2. Download [`CardTimeMachine-1.2.10.zip`](CardTimeMachine-1.2.10.zip).
+2. Download [`CardTimeMachine-1.2.14.zip`](CardTimeMachine-1.2.14.zip).
 3. Extract the `CardTimeMachine` folder into:
 
    ```text
@@ -246,7 +246,7 @@ Starting with 1.2.9, every card's library detail view has **Exclude this card / 
 
 4. Launch the game. Open the **Card Library**, click a card, and use **↑ / ↓** on the large card view. The mod's settings page is under **Settings → Mods → Card Time Machine**.
 
-> The archived [`CardTimeMachine-1.0.6.zip`](CardTimeMachine-1.0.6.zip) is still in the repository, but it lacks card-pool exclusion and the 1.2.x upgrade fixes. New installs should use 1.2.10.
+> The archived [`CardTimeMachine-1.0.6.zip`](CardTimeMachine-1.0.6.zip) is still in the repository, but it lacks card-pool exclusion and the 1.2.x upgrade fixes. New installs should use 1.2.14.
 
 ### Usage
 
