@@ -6,7 +6,7 @@
 
 **把被削的卡，切回你喜欢的那个版本。**
 
-[![Release](https://img.shields.io/badge/release-1.2.22-2ea44f)](../../releases)
+[![Release](https://img.shields.io/badge/release-1.2.25-2ea44f)](../../releases)
 [![Requires](https://img.shields.io/badge/requires-BaseLib-8957e5)](#安装)
 [![Game](https://img.shields.io/badge/Slay%20the%20Spire%202-v0.114.0%20public--beta-1f6feb)](https://store.steampowered.com/app/2868840/)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey)](#授权--license)
@@ -33,8 +33,8 @@
 
 ### 当前版本
 
-- **稳定版 `v1.2.22`**：默认推荐，包含 8 版本逐卡回退、卡池排除、预设排除表、违逆/摧残等 13 张卡旧版升级数值修复，以及迷雾/跟踪/同步/幻景/叽诗句旧版本补全。**1.2.9 起只依赖 BaseLib，不再需要 CVC。** 1.2.22 找回旧版迷雾（`v0.107.1`）的「奇巧」词条；1.2.18 修复旧版「计划妥当」结束回合时不弹选牌窗口、整局卡住的问题（改为在结束回合前选牌），并让「铸剑」只认本场铸出的君王之剑，牌组里残留的旧剑不再顶掉新剑。下载 [`CardTimeMachine-1.2.22.zip`](CardTimeMachine-1.2.22.zip)，对应的 Release 是 [`v1.2.22`](../../releases/tag/v1.2.22)。
-- **旧稳定版 `v1.0.6` / `v1.2.8` / `v1.2.9` / `v1.2.10` / `v1.2.13` / `v1.2.14` / `v1.2.18`**：保留归档；新安装请直接用 1.2.22。
+- **稳定版 `v1.2.25`**：默认推荐，包含 8 版本逐卡回退、卡池排除、预设排除表、违逆/摧残等 13 张卡旧版升级数值修复，以及迷雾/跟踪/同步/幻景/叽诗句旧版本补全。**1.2.9 起只依赖 BaseLib，不再需要 CVC。** 1.2.25 补回旧版毒性爆发、战鼓与牺牲的真实现，并把这三张卡的旧版描述改成机制文案；1.2.22 找回旧版迷雾（`v0.107.1`）的「奇巧」词条；1.2.18 修复旧版「计划妥当」结束回合时不弹选牌窗口、整局卡住的问题（改为在结束回合前选牌），并让「铸剑」只认本场铸出的君王之剑，牌组里残留的旧剑不再顶掉新剑。下载 [`CardTimeMachine-1.2.25.zip`](CardTimeMachine-1.2.25.zip)，对应的 Release 是 [`v1.2.22`](../../releases/tag/v1.2.25)。
+- **旧稳定版 `v1.0.6` / `v1.2.8` / `v1.2.9` / `v1.2.10` / `v1.2.13` / `v1.2.14` / `v1.2.18` / `v1.2.22`**：保留归档；新安装请直接用 1.2.25。
 
 两个包二选一安装，不要同时放进 `mods`。只需要 **BaseLib**；1.2.9 已移除 CVC 依赖。
 
@@ -87,7 +87,7 @@ B 站： [卡牌时光机 · B 站演示](https://www.bilibili.com/video/BV1zA1x
 ### 安装
 
 1. 在 Steam 创意工坊订阅 **BaseLib**（物品 ID `3737335127`）。
-2. 下载 [`CardTimeMachine-1.2.22.zip`](CardTimeMachine-1.2.22.zip)。
+2. 下载 [`CardTimeMachine-1.2.25.zip`](CardTimeMachine-1.2.25.zip)。
 3. 解压后把整个 `CardTimeMachine` 文件夹放进游戏的 `mods` 目录：
 
    ```text
@@ -99,7 +99,7 @@ B 站： [卡牌时光机 · B 站演示](https://www.bilibili.com/video/BV1zA1x
 
 4. 启动游戏。进入 **卡牌百科**，点开一张有旧版本的卡即可预览；设置页会出现「卡牌时光机」的配置入口。
 
-> 旧稳定版 [`CardTimeMachine-1.0.6.zip`](CardTimeMachine-1.0.6.zip) 仍保留在仓库里，但它没有卡池排除，也没有 1.2.x 的升级数值修复；新安装请直接用 1.2.22。
+> 旧稳定版 [`CardTimeMachine-1.0.6.zip`](CardTimeMachine-1.0.6.zip) 仍保留在仓库里，但它没有卡池排除，也没有 1.2.x 的升级数值修复；新安装请直接用 1.2.25。
 
 ### 使用
 
@@ -206,8 +206,8 @@ Bilibili: [Card Time Machine · demo](https://www.bilibili.com/video/BV1zA1xzKEX
 
 ### Current release
 
-- **Stable `v1.2.22`** — the default recommendation: eight-version card rollback, card-pool exclusion, preset bans, old-upgrade-value fixes for Defy, Debilitate and 11 other cards, plus the old-version coverage for Haze, Tracking, Synchronize, Eidolon and Ki Verse. **As of 1.2.9 only BaseLib is required; CVC is no longer needed.** 1.2.22 restores the missing **Sly** keyword on the legacy Haze (`v0.107.1`); 1.2.18 fixed the legacy Well Laid Plans ending the turn without a card-selection prompt and locking the run (selection now happens before the turn ends), and made Refine Blade only count the Sovereign Blade forged in the current combat so a stray copy left in the deck can no longer swallow the new one. Download [`CardTimeMachine-1.2.22.zip`](CardTimeMachine-1.2.22.zip); the matching release is [`v1.2.22`](../../releases/tag/v1.2.22).
-- **Archived `v1.0.6` / `v1.2.8` / `v1.2.9` / `v1.2.10` / `v1.2.13` / `v1.2.14` / `v1.2.18`** — kept for reference; new installs should use 1.2.22.
+- **Stable `v1.2.25`** — the default recommendation: eight-version card rollback, card-pool exclusion, preset bans, old-upgrade-value fixes for Defy, Debilitate and 11 other cards, plus the old-version coverage for Haze, Tracking, Synchronize, Eidolon and Ki Verse. **As of 1.2.9 only BaseLib is required; CVC is no longer needed.** 1.2.25 restores the legacy Outbreak, Drum of Battle and Sacrifice behaviours and rewrites their old-version card text in plain mechanics; 1.2.22 restores the missing **Sly** keyword on the legacy Haze (`v0.107.1`); 1.2.18 fixed the legacy Well Laid Plans ending the turn without a card-selection prompt and locking the run (selection now happens before the turn ends), and made Refine Blade only count the Sovereign Blade forged in the current combat so a stray copy left in the deck can no longer swallow the new one. Download [`CardTimeMachine-1.2.25.zip`](CardTimeMachine-1.2.25.zip); the matching release is [`v1.2.22`](../../releases/tag/v1.2.25).
+- **Archived `v1.0.6` / `v1.2.8` / `v1.2.9` / `v1.2.10` / `v1.2.13` / `v1.2.14` / `v1.2.18` / `v1.2.22`** — kept for reference; new installs should use 1.2.25.
 
 Install one package or the other, not both. Only **BaseLib** is required; 1.2.9 removed the CVC dependency.
 
@@ -234,7 +234,7 @@ Starting with 1.2.9, every card's library detail view has **Exclude this card / 
 ### Install
 
 1. Subscribe to **BaseLib** (`3737335127`) on the Steam Workshop.
-2. Download [`CardTimeMachine-1.2.22.zip`](CardTimeMachine-1.2.22.zip).
+2. Download [`CardTimeMachine-1.2.25.zip`](CardTimeMachine-1.2.25.zip).
 3. Extract the `CardTimeMachine` folder into:
 
    ```text
@@ -246,7 +246,7 @@ Starting with 1.2.9, every card's library detail view has **Exclude this card / 
 
 4. Launch the game. Open the **Card Library**, click a card, and use **↑ / ↓** on the large card view. The mod's settings page is under **Settings → Mods → Card Time Machine**.
 
-> The archived [`CardTimeMachine-1.0.6.zip`](CardTimeMachine-1.0.6.zip) is still in the repository, but it lacks card-pool exclusion and the 1.2.x upgrade fixes. New installs should use 1.2.22.
+> The archived [`CardTimeMachine-1.0.6.zip`](CardTimeMachine-1.0.6.zip) is still in the repository, but it lacks card-pool exclusion and the 1.2.x upgrade fixes. New installs should use 1.2.25.
 
 ### Usage
 
