@@ -6,7 +6,7 @@
 
 **把被削的卡，切回你喜欢的那个版本。**
 
-[![Release](https://img.shields.io/badge/release-1.2.29-2ea44f)](../../releases)
+[![Release](https://img.shields.io/badge/release-1.2.30-2ea44f)](../../releases)
 [![Requires](https://img.shields.io/badge/requires-BaseLib-8957e5)](#安装)
 [![Game](https://img.shields.io/badge/Slay%20the%20Spire%202-v0.115.0%20public--beta-1f6feb)](https://store.steampowered.com/app/2868840/)
 
@@ -29,7 +29,7 @@
 ### 安装
 
 1. 订阅 **BaseLib**（创意工坊 `3737335127`）。
-2. 下载 [`CardTimeMachine-1.2.29.zip`](CardTimeMachine-1.2.29.zip)，解压后把整个 `CardTimeMachine` 文件夹放进：
+2. 下载 [`CardTimeMachine-1.2.30.zip`](CardTimeMachine-1.2.30.zip)，解压后把整个 `CardTimeMachine` 文件夹放进：
    ```text
    ...\Slay the Spire 2\mods\CardTimeMachine\
    ```
@@ -55,6 +55,7 @@
 ### 注意
 
 - 适配游戏 `v0.115.0`（`public-beta`）。0.115 的旋律系统大改，0.114 的 21 张数值牌与 7 张重做牌（恐惧、和声之盾、凝神、乐观、平稳韵律、调音、雕琢打击）都能切回旧版。
+- 1.2.30 修复旧版「计划妥当」多张叠加不生效。
 - 多人联机未测；需要双方同模组版本、同排除表。
 - 和其它改卡牌数据/描述的模组可能冲突。
 
@@ -79,11 +80,11 @@
 
 Only versions where a card actually changed are listed; identical versions fold into the newest one.
 
-**Install** — subscribe to **BaseLib** (`3737335127`), download [`CardTimeMachine-1.2.29.zip`](CardTimeMachine-1.2.29.zip), extract the `CardTimeMachine` folder into `...\Slay the Spire 2\mods\`.
+**Install** — subscribe to **BaseLib** (`3737335127`), download [`CardTimeMachine-1.2.30.zip`](CardTimeMachine-1.2.30.zip), extract the `CardTimeMachine` folder into `...\Slay the Spire 2\mods\`.
 
 **Use** — Card Library → open a card → **↑ / ↓** → Apply. Batch via Settings → Mods → Card Time Machine. Card-pool exclusion is a soft ban (no deck changes).
 
-**Notes** — built for game `v0.115.0` (`public-beta`); 1.2.29 fixes the legacy Astral Pulse (0.103.x) hitting twice at 14; 1.2.28 keeps the 0.114 versions of the 21 numeric-change cards and 7 reworked cards (Fear, Harmonic Shield, Locked In, Optimism, Steady Cadence, Tune, Sculpting Strike). Multiplayer untested. May conflict with other card-data mods.
+**Notes** — built for game `v0.115.0` (`public-beta`); 1.2.30 fixes legacy Well-Laid Plans (0.107.1) not stacking when played multiple times; 1.2.29 fixes the legacy Astral Pulse (0.103.x) hitting twice at 14; 1.2.28 keeps the 0.114 versions of the 21 numeric-change cards and 7 reworked cards (Fear, Harmonic Shield, Locked In, Optimism, Steady Cadence, Tune, Sculpting Strike). Multiplayer untested. May conflict with other card-data mods.
 
 Credits: **jiegec / Revert Anthony** (architecture), **BaseLib**, **Mega Crit**. No open-source license; personal use only.
 

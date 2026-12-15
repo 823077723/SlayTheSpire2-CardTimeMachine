@@ -1,3 +1,8 @@
+## 1.2.30 — stable / 正式版
+
+- **修复：计划妥当（Well-Laid Plans）旧版重复打出不叠加**。`v0.107.1` 的 `WellLaidPlansPower` 是 `Counter`（每张累加 Amount），而当前版是 `Single` 整手保留；旧补丁在 `PowerCmd.Apply` 之后又 `SetAmount(RetainAmount.BaseValue)`，把已叠的层数覆盖成最后一张牌的值（2+1 变 1）。现在删掉该覆盖行、保留旧版标记，`PowerCmd.Apply` 自己会累加，2+1 与 1+2 都得到 3 张。
+- 版本 1.2.30；其余卡牌数值与行为未变。
+
 ## 1.2.29 — stable / 正式版
 
 - **修复：星界脉冲（Astral Pulse）旧版打两下**。`v0.103.x` 的这张卡只有 14 点伤害、没有连击变量，表里不声明就连击沿用新版的 2 —— 显示 14、实际打出 14×2。现在在数据生成器里把该版本固定为 `HitCount 1`，以后重生成不会再被冲掉。
